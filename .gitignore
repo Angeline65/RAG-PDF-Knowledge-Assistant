@@ -1,4 +1,21 @@
+# API keys
 .env
+.env.*
+
+# Virtual environment
 venv/
+.venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Vector database
 vectorstore/
+
+# Chat history database
+chat_history.db
+
+# IDE
+.vscode/
+.idea/
